@@ -13,4 +13,4 @@ Choose `*-setup-*-amd64.exe` for Windows x64 or `*-arm64.dmg` for Apple Silicon.
 
 The desktop updater checks Ed25519 signatures on full archives and delta packages. Each delta applies to its listed starting version. No GitHub account or token is required for this feed.
 
-**Migration** — v0.6.58 is an archived JingGou build. Its binaries still check the original endpoint. Existing installations need a one-time manual installation of a build configured for this feed when available.
+**Migration** — v0.6.58 is an archived build. Its binaries still check the original endpoint. Existing installations need a one-time manual installation of a build configured for this feed when available.
